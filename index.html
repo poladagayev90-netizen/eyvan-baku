@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eyvan Restoranı — Eyvanda fərq var · Binəqədi</title>
+<meta name="description" content="Eyvan Restoranı, Binəqədi, Abay Kunanbayev 7. 09:00–02:00. Sakit zal, oyun zalı, kabinetlər, böyük ekranda canlı futbol. Rezervasiya: 055 880 18 38.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a1424">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eyvan Restoranı — Eyvanda fərq var">
+<meta property="og:description" content="Binəqədi, Abay Kunanbayev 7 · 09:00–02:00 · sakit zal, oyun zalı, kabinetlər, canlı futbol">
+<meta property="og:image" content="https://images.unsplash.com/photo-1709548145082-04d0cde481d4?auto=format&fit=crop&w=1200&h=630&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Fira+Sans+Extra+Condensed:wght@500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1424'/%3E%3Cpath d='M32 10l5 13 13-5-5 13 13 5-13 5 5 13-13-5-5 13-5-13-13 5 5-13-13-5 13-5-5-13 13 5z' fill='%23d4af62'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#bron" data-i18n="skip">Rezervə keç</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="Eyvan Restoranı">
+    <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#rosette"/></svg>
+    <span class="brand__word">Eyvan<small data-i18n="brand.sub">restoranı</small></span>
+  </a>
+  <nav class="nav" aria-label="Bölmələr">
+    <a href="#menyu" data-i18n="nav.menu">Menyu</a>
+    <a href="#zallar" data-i18n="nav.rooms">Zallar</a>
+    <a href="#gun" data-i18n="nav.day">Bir gün</a>
+    <a href="#unvan" data-i18n="nav.visit">Ünvan</a>
+  </nav>
+  <div class="top__right">
+    <div class="lang" role="group" aria-label="Dil">
+      <button type="button" data-lang="az" aria-pressed="true">AZ</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn--gold btn--sm top__cta" href="#bron" data-i18n="cta.book">Masa saxla</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO: the arrivals board -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__photo" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <h1 id="hero-title" class="hero__title"><span data-i18n="hero.t1">Eyvanda</span> <em data-i18n="hero.t2">fərq var.</em></h1>
+      <p class="hero__lead" data-i18n="hero.lead">Binəqədidə, Abay Kunanbayev 7. Səhər yeməyindən gecə saat ikiyədək: sakit zal, oyun zalı, kabinetlər və böyük ekranda canlı futbol.</p>
+      <div class="hero__actions">
+        <a class="btn btn--gold" href="#bron" data-i18n="cta.book2">Masanı saxla</a>
+        <a class="btn btn--line" href="#menyu" data-i18n="cta.menu">Menyuya bax</a>
+      </div>
+      <a class="hero__tel" href="tel:+994558801838"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="hero.tel">Rezerv telefonla:</span> <b>055 880 18 38</b></a>
+    </div>
+
+    <div class="board" role="region" aria-labelledby="board-cap">
+      <div class="board__head">
+        <span class="board__cap" id="board-cap" data-i18n="board.cap">Bu gün Eyvanda</span>
+        <span class="board__clock flaps js-clock" aria-label="Bakı vaxtı"></span>
+      </div>
+      <ol class="board__rows js-rows">
+        <li class="row" data-room="quiet"><button type="button" class="row__btn">
+          <span class="flaps row__name" data-flap="room.quiet"></span>
+          <span class="row__what" data-i18n="room.quiet.what">Ailə, söhbət, sakit nahar</span>
+          <svg class="row__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button></li>
+        <li class="row" data-room="game"><button type="button" class="row__btn">
+          <span class="flaps row__name" data-flap="room.game"></span>
+          <span class="row__what" data-i18n="room.game.what">Stolüstü oyunlar</span>
+          <svg class="row__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button></li>
+        <li class="row" data-room="cabin"><button type="button" class="row__btn">
+          <span class="flaps row__name" data-flap="room.cabin"></span>
+          <span class="row__what" data-i18n="room.cabin.what">Qapalı masa, öz qapınız</span>
+          <svg class="row__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button></li>
+        <li class="row" data-room="screen"><button type="button" class="row__btn">
+          <span class="flaps row__name" data-flap="room.screen"></span>
+          <span class="row__what" data-i18n="room.screen.what">Canlı futbol · beIN Sports</span>
+          <svg class="row__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button></li>
+      </ol>
+      <p class="board__foot"><span class="dot js-dot"></span><span class="js-status">—</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE: reservation -->
+<section class="menu" id="menyu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <div class="menu__head">
+      <h2 id="menu-title" class="h2" data-html="m.title">Menyu, <em>qiyməti ilə.</em></h2>
+      <p class="menu__note" data-i18n="m.note">Qiymətlər Eyvanın menyusundan (aprel 2025). Məkanda dəyişmiş ola bilər.</p>
+    </div>
+    <div class="menu__bar">
+      <div class="tabs js-tabs" role="tablist"></div>
+      <label class="search"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><input class="js-q" type="search" data-ph="m.search" placeholder="Menyuda axtar" aria-label="Menyuda axtar"></label>
+    </div>
+    <div class="menu__body js-menu"></div>
+    <p class="menu__empty js-empty" hidden data-i18n="m.empty">Bu adda yemək tapılmadı.</p>
+  </div>
+  <div class="traybar js-traybar" hidden>
+    <span class="js-traytext"></span>
+    <a class="btn btn--gold btn--sm" href="#bron" data-i18n="m.tobook">Rezervə keç</a>
+  </div>
+</section>
+
+<section class="bron" id="bron" aria-labelledby="bron-title">
+  <div class="wrap bron__grid">
+    <div class="bron__intro">
+      <h2 id="bron-title" class="h2" data-html="b.title">Masanı <em>öncədən</em> saxla.</h2>
+      <p class="lead" data-i18n="b.lead">Zalı, günü, saatı seç. Lövhə sənin rezervini yazacaq, mesaj isə hazır halda Eyvana gedəcək.</p>
+
+      <div class="ticket" aria-live="polite">
+        <div class="ticket__row"><span class="ticket__k" data-i18n="t.day">Gün</span><span class="flaps js-t-day"></span></div>
+        <div class="ticket__row"><span class="ticket__k" data-i18n="t.time">Saat</span><span class="flaps js-t-time"></span></div>
+        <div class="ticket__row"><span class="ticket__k" data-i18n="t.room">Zal</span><span class="flaps js-t-room"></span></div>
+        <div class="ticket__row"><span class="ticket__k" data-i18n="t.ppl">Qonaq</span><span class="flaps js-t-ppl"></span></div>
+        <div class="ticket__row ticket__sent js-sentrow" hidden><span class="ticket__k">✓</span><span class="flaps is-gold js-t-sent"></span></div>
+        <p class="ticket__night js-night" hidden data-i18n="t.night">Gecəyarısından sonra — seçdiyin günün gecəsi.</p>
+      </div>
+    </div>
+
+    <form class="book js-book" novalidate>
+      <fieldset class="step">
+        <legend class="step__t"><span class="step__n">1</span><span data-i18n="s.room">Hansı zal?</span></legend>
+        <div class="rooms js-rooms">
+          <button type="button" class="pick" data-room="quiet" aria-pressed="true"><img alt="" loading="lazy" src="https://images.unsplash.com/photo-1667388969250-1c7220bf3f37?auto=format&fit=crop&w=320&h=220&q=70"><span data-i18n="r.quiet">Sakit zal</span></button>
+          <button type="button" class="pick" data-room="game" aria-pressed="false"><img alt="" loading="lazy" src="https://images.unsplash.com/photo-1781917389840-f7e45248c2a7?auto=format&fit=crop&w=320&h=220&q=70"><span data-i18n="r.game">Oyun zalı</span></button>
+          <button type="button" class="pick" data-room="cabin" aria-pressed="false"><img alt="" loading="lazy" src="https://images.unsplash.com/photo-1759301495161-31027c795358?auto=format&fit=crop&w=320&h=220&q=70"><span data-i18n="r.cabin">Kabinet</span></button>
+          <button type="button" class="pick" data-room="screen" aria-pressed="false"><img alt="" loading="lazy" src="https://images.unsplash.com/photo-1727334291228-188f30b43f1f?rect=200,300,3600,3127&auto=format&fit=crop&w=320&h=220&q=70"><span data-i18n="r.screen">Böyük ekran</span></button>
+        </div>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend class="step__t"><span class="step__n">2</span><span data-i18n="s.day">Hansı gün?</span></legend>
+        <div class="days js-days" role="group"></div>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend class="step__t"><span class="step__n">3</span><span data-i18n="s.time">Saat neçədə?</span></legend>
+        <div class="strip">
+          <div class="strip__zones" aria-hidden="true">
+            <span style="--a:0;--b:6" data-i18n="z.morning">Səhər</span>
+            <span style="--a:6;--b:14" data-i18n="z.day">Gündüz</span>
+            <span style="--a:14;--b:24" data-i18n="z.eve">Axşam</span>
+            <span style="--a:24;--b:33" data-i18n="z.night">Gecə</span>
+          </div>
+          <div class="strip__slots js-slots" role="group"></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="step step--row">
+        <div>
+          <legend class="step__t"><span class="step__n">4</span><span data-i18n="s.ppl">Neçə nəfər?</span></legend>
+          <div class="stepper">
+            <button type="button" class="stepper__b js-minus" aria-label="−1">−</button>
+            <output class="stepper__v js-ppl">2</output>
+            <button type="button" class="stepper__b js-plus" aria-label="+1">+</button>
+          </div>
+        </div>
+        <div class="occ-wrap">
+          <span class="step__t step__t--sub" data-i18n="s.occ">Səbəb (istəyə görə)</span>
+          <div class="occ js-occ">
+            <button type="button" class="chip" data-occ="bday" aria-pressed="false" data-i18n="o.bday">Ad günü</button>
+            <button type="button" class="chip" data-occ="biz" aria-pressed="false" data-i18n="o.biz">Biznes nahar</button>
+            <button type="button" class="chip" data-occ="match" aria-pressed="false" data-i18n="o.match">Futbol axşamı</button>
+            <button type="button" class="chip" data-occ="family" aria-pressed="false" data-i18n="o.family">Ailə ilə</button>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend class="step__t"><span class="step__n">5</span><span data-i18n="s.pre">Süfrəyə əvvəlcədən (istəyə görə)</span></legend>
+        <p class="hint" data-i18n="s.prehint">Menyudan «+» ilə də əlavə edə bilərsən, gələndə hazır olsun.</p>
+        <div class="quick js-quick"></div>
+        <ul class="tray js-tray"></ul>
+        <p class="tray__sum js-sum" hidden></p>
+      </fieldset>
+
+      <fieldset class="step step--row step--last">
+        <label class="field"><span data-i18n="s.name">Adınız</span><input class="js-name" name="name" autocomplete="given-name" maxlength="40" data-ph="s.nameph" placeholder="Məs.: Leyla"></label>
+        <label class="field field--grow"><span data-i18n="s.note">Qeyd</span><input class="js-note" name="note" maxlength="120" data-ph="s.noteph" placeholder="Məs.: pəncərə kənarı, uşaq stulu"></label>
+      </fieldset>
+
+      <p class="mini js-mini" aria-live="polite"></p>
+      <div class="send">
+        <button type="submit" class="btn btn--gold btn--big"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="b.send">WhatsApp-da göndər</span></button>
+        <a class="btn btn--line" href="tel:+994558801838"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="b.call">və ya zəng et</span></a>
+      </div>
+      <p class="fine js-err" role="alert" hidden></p>
+      <details class="preview">
+        <summary data-i18n="b.preview">Mesaj necə görünəcək?</summary>
+        <pre class="js-preview"></pre>
+      </details>
+      <p class="fine" data-i18n="b.fine">Göndərməzdən əvvəl mesajı WhatsApp-da görəcəksiniz. Rezerv Eyvan təsdiqlədikdən sonra qüvvəyə minir.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="rooms-sec" id="zallar" aria-labelledby="zal-title">
+  <div class="wrap">
+    <h2 id="zal-title" class="h2 h2--ink" data-html="z.title">Bir ünvan, <em>dörd ab-hava.</em></h2>
+    <div class="zal">
+      <article class="zal__item zal__item--a">
+        <img class="zal__img" alt="" loading="lazy" src="https://images.unsplash.com/photo-1667388969250-1c7220bf3f37?auto=format&fit=crop&w=1100&h=760&q=75">
+        <div class="zal__txt"><h3 data-i18n="r.quiet">Sakit zal</h3><p data-i18n="zl.quiet">Ailə ilə nahar, uzun söhbət, sakit səhər yeməyi. Səs-küydən uzaq masa.</p><button class="link js-pickroom" data-room="quiet" data-i18n="zl.pick">Bu zalı seç</button></div>
+      </article>
+      <article class="zal__item zal__item--b">
+        <img class="zal__img" alt="" loading="lazy" src="https://images.unsplash.com/photo-1781917389840-f7e45248c2a7?auto=format&fit=crop&w=900&h=900&q=75">
+        <div class="zal__txt"><h3 data-i18n="r.game">Oyun zalı</h3><p data-i18n="zl.game">Stolüstü oyunlar, çay və dostlar. Axşamı masada uzatmaq istəyənlər üçün.</p><button class="link js-pickroom" data-room="game" data-i18n="zl.pick">Bu zalı seç</button></div>
+      </article>
+      <article class="zal__item zal__item--c">
+        <img class="zal__img" alt="" loading="lazy" src="https://images.unsplash.com/photo-1759301495161-31027c795358?auto=format&fit=crop&w=900&h=1100&q=75">
+        <div class="zal__txt"><h3 data-i18n="r.cabins">Kabinetlər</h3><p data-i18n="zl.cabin">Qapalı masa: ad günü, ailə məclisi, biznes görüşü. Öncədən saxlamaq daha yaxşıdır.</p><button class="link js-pickroom" data-room="cabin" data-i18n="zl.pick">Bu zalı seç</button></div>
+      </article>
+      <article class="zal__item zal__item--d">
+        <img class="zal__img" alt="" loading="lazy" src="https://images.unsplash.com/photo-1727334291228-188f30b43f1f?rect=200,300,3600,3127&auto=format&fit=crop&w=1100&h=760&q=75">
+        <div class="zal__txt"><h3 data-i18n="r.screen">Böyük ekran</h3><p data-i18n="zl.screen">Canlı futbol böyük ekranda. Oyun axşamları masalar tez dolur, ona görə dostlarını topla və yerini öncədən saxla.</p><button class="link js-pickroom" data-room="screen" data-i18n="zl.pick">Bu zalı seç</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- A DAY AT EYVAN -->
+<section class="day" id="gun" aria-labelledby="day-title">
+  <div class="day__pin">
+    <div class="day__head wrap">
+      <h2 id="day-title" class="h2" data-html="d.title">Eyvanda <em>bir gün.</em></h2>
+      <span class="flaps day__clock js-dayclock" aria-hidden="true"></span>
+    </div>
+    <div class="day__track js-track">
+      <article class="stop" data-time="09:00">
+        <img alt="" loading="lazy" src="https://images.unsplash.com/photo-1647772809798-f34d785c981c?auto=format&fit=crop&w=760&h=560&q=75">
+        <time>09:00</time><h3 data-i18n="d.1t">Səhər yeməyi</h3><p data-i18n="d.1">Zəngin səhər yeməyi seti, çay və isti çörək. Günə yavaş başlamaq üçün.</p>
+      </article>
+      <article class="stop" data-time="13:00">
+        <img alt="" loading="lazy" src="https://images.unsplash.com/photo-1445979323117-80453f573b71?auto=format&fit=crop&w=760&h=560&q=75">
+        <time>13:00</time><h3 data-i18n="d.2t">Biznes nahar</h3><p data-i18n="d.2">İşgüzar görüş üçün sakit masa: nar qovurma, çoban qovurma, toyuq tabaka.</p>
+      </article>
+      <article class="stop" data-time="19:00">
+        <img alt="" loading="lazy" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=760&h=560&q=75">
+        <time>19:00</time><h3 data-i18n="d.3t">Axşam süfrəsi</h3><p data-i18n="d.3">Sac qarışıq, kabablar, xəngəl seti. Sevdiklərinlə böyük süfrə.</p>
+      </article>
+      <article class="stop" data-time="21:00">
+        <img alt="" loading="lazy" src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=760&h=560&q=75">
+        <time>21:00</time><h3 data-i18n="d.4t">Futbol axşamı</h3><p data-i18n="d.4">Böyük ekranda canlı oyun. Komandana dəstək ol, masan isə hazır olsun.</p>
+      </article>
+      <article class="stop" data-time="23:30">
+        <img alt="" loading="lazy" src="https://images.unsplash.com/photo-1761828122856-8703baac8e86?auto=format&fit=crop&w=760&h=560&q=75">
+        <time>23:30</time><h3 data-i18n="d.5t">Çay dəstgahı</h3><p data-i18n="d.5">On iki növ mürəbbə, paxlava, qovrulmuş şabalıd. Söhbətin ən uzun yeri.</p>
+      </article>
+      <article class="stop stop--end" data-time="02:00">
+        <time>02:00</time><h3 data-i18n="d.6t">Sabah görüşərik</h3><p data-i18n="d.6">Qapılar səhər 09:00-da yenidən açılır.</p>
+        <a class="btn btn--gold" href="#bron" data-i18n="cta.book">Masa saxla</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+
+
+<!-- VISIT -->
+<section class="visit" id="unvan" aria-labelledby="visit-title">
+  <div class="wrap visit__grid">
+    <div>
+      <h2 id="visit-title" class="h2 h2--ink" data-html="v.title">Abay Kunanbayev, <em>7.</em></h2>
+      <p class="visit__addr" data-i18n="v.addr">Binəqədi rayonu, Bakı</p>
+      <div class="visit__actions">
+        <a class="btn btn--navy" href="https://www.google.com/maps/place/Eyvan+Restoran/@40.4266358,49.8471257,17z/data=!3m1!4b1!4m6!3m5!1s0x403089d2d849071f:0x89e02ee525a68516!8m2!3d40.4266358!4d49.8471257!16s%2Fg%2F11mdh044y6" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="v.dir">Yol tarifi</span></a>
+        <a class="btn btn--navyline" href="https://www.instagram.com/eyvan_baku/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg><span>@eyvan_baku</span></a>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt data-i18n="v.hours">İş saatı</dt><dd>09:00–02:00</dd></div>
+      <div><dt data-i18n="v.res">Rezervasiya</dt><dd><a href="tel:+994558801838">055 880 18 38</a></dd></div>
+      <div><dt data-i18n="v.rooms">Zallar</dt><dd data-i18n="v.roomsv">Sakit zal · Oyun zalı · Kabinetlər</dd></div>
+      <div><dt data-i18n="v.live">Canlı yayım</dt><dd data-i18n="v.livev">Futbol, böyük ekranda</dd></div>
+      <div class="facts__now"><dt data-i18n="v.now">İndi</dt><dd class="js-status2">—</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p class="foot__line" data-i18n="f.line">Bizi seçdiyiniz üçün təşəkkür edirik!</p>
+    <div class="foot__meta">
+      <span data-i18n="f.demo">Konsept dizayn · demo versiya</span>
+      <span data-i18n="f.photos">Şəkillər müvəqqətidir (Unsplash)</span>
+      <span data-html="f.credit"><a href="https://speaklab.me" target="_blank" rel="noopener">SpeakLab</a> tərəfindən hazırlanıb</span>
+      <a href="#top" data-i18n="f.top">Yuxarı ↑</a>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Sürətli keçid">
+  <a href="tel:+994558801838"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="mb.call">Zəng</span></a>
+  <a href="#menyu"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg><span data-i18n="mb.menu">Menyu</span></a>
+  <a class="mbar__main" href="#bron" data-i18n="cta.book">Masa saxla</a>
+</nav>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="rosette" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M32 6l6.2 15 15-6.2L47 30l11 2-11 2 6.2 15.2-15-6.2L32 58l-6.2-15-15 6.2L17 34 6 32l11-2-6.2-15.2 15 6.2z"/><circle cx="32" cy="32" r="8.5"/><circle cx="32" cy="32" r="2.6" fill="currentColor"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 20l1.3-4.2A8.5 8.5 0 1 1 8.4 19z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M9 8.6c0 3.2 2.9 6.3 6.3 6.4l1-1.4-1.9-1-1 .8a4.6 4.6 0 0 1-2.3-2.3l.8-1-1-1.9z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
